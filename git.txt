@@ -1,0 +1,11 @@
+## when we create a new repository
+
+ git --version 
+ git init 
+ git add .
+ git commit -m "message for commit"
+ git remote add origin https://github.com/imdevamsh/Python.git
+ git branch
+ git push -u origin master
+
+ 
